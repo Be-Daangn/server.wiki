@@ -1,10 +1,10 @@
-# 📌BASE URI: http://15.164.251.55:5000/api/
+# 📌BASE URI: http://15.164.251.55:5000/api/main
 
 ## [GET] 새소식 리스트
 
 | METHOD  | PATH |
 | :------ | :--: | 
-|   GET   | /main/news | 
+|   GET   | /news | 
 
 
 
