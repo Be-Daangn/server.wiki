@@ -6,7 +6,29 @@
 | :------ | :--: | 
 |   GET   | /main/news | 
 
+
+
+
+### 📌Request-Header
+```
+`Content-Type` : `application/json`
+```
+
 ### 📌RESPONSE BODY
+
+| KEY  | 설명 | 타입 |
+| :------ | :--: | ------: |
+| KEY  | 설명 | 타입 |
+| :------ | :--: | ------: |
+
+
+
+
+
+
+
+
+
 #### 성공
 
 ```
