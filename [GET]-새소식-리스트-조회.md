@@ -15,6 +15,16 @@
 
 ### 📌RESPONSE BODY
 
+| key | 설명 | 타입 | 비고 |
+|---|:---:|---:|---:|   
+| `_id` | 게시글 별 아이디 값 | `String` | |
+| `title_idx` | 게시글 인덱스 번호 | `Number` | |
+| `title` | 게시글 제목 (가게 이름) | `String` | |
+| `image` | 사진 저장 주소 | `String` | |
+| `event` | 행사 제목 | `String` | |
+| `place` | 장소 | `String` | |  
+| `info` | 글 내용 | `String` | |
+
 #### 성공
 
 ```
