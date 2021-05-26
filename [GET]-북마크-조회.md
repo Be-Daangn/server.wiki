@@ -13,7 +13,18 @@
 `Content-Type` : `application/json`
 ```
 
-### 📌RESPONSE BODY
+### 📌RESPONSE BODY   
+
+| key | 설명 | 타입 | 비고 |
+|---|:---:|---:|---:|   
+| `_id` | 게시글 별 아이디 값 | `String` | |
+| `title_idx` | 게시글 인덱스 번호 | `Number` | |
+| `title` | 게시글 제목 | `String` | |
+| `image` | 사진 저장 주소 | `String` | |
+| `review` | 후기 개수 | `Number` | |
+| `customer` | 단골 개수 | `Number` | |
+| `place` | 장소 | `String` | |  
+| `bookmark` | 북마크 설정 여부 | `Boolean` | |
 
 #### 성공 - bookmark 가 true인 게시글만 조회 가능
 
